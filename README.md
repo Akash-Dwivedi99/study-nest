@@ -63,6 +63,6 @@ To create a welcoming digital study community that makes learning more collabora
 
 Currently under development as part of the TBI-GEU Full Stack Web Development Internship.
 
----
 
+---
 **StudyNest | Study together. Grow together. 🌱**
