@@ -4,6 +4,7 @@
 
 **StudyNest is a cozy virtual study platform where students study together, stay focused, and grow together.**
 
+**Live demo:** https://study-nest-1l1ev83es-akashdwivedi56789-1468.vercel.app/
 ## 📖 About the Project
 
 Studying alone can sometimes make it difficult to maintain consistency, motivation, and concentration.
