@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom'
+import heroImage from '../assets/hero-study-room.png' 
 
 function Hero() {
   return (
@@ -10,14 +11,7 @@ function Hero() {
         <Link className="lamp-button" to="/rooms">Join a Room <span aria-hidden="true">↗</span></Link>
         <p className="hero-tagline">Buddy. Focus. Flourish.</p>
       </div>
-      <div className="reading-nook" role="img" aria-label="An inviting evening study nook with books and warm lamplight">
-        <div className="nook-window"><span className="window-moon" /><span className="window-star star-one">✦</span><span className="window-star star-two">·</span></div>
-        <div className="nook-shelf"><span /><span /><span /><span /><span /></div>
-        <div className="nook-lamp"><span className="lamp-glow" /><span className="lamp-shade" /><span className="lamp-stem" /><span className="lamp-base" /></div>
-        <div className="nook-books"><span /><span /><span /></div>
-        <div className="nook-desk" />
-        <div className="nook-note"><span>little by little</span><span>✦</span></div>
-      </div>
+      <img className="hero-image" src={heroImage}alt="Student studying at a desk in a cozy room at night"/>
     </section>
   )
 }

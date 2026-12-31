@@ -1,22 +1,32 @@
 import { Link } from 'react-router-dom'
+import logo from '../assets/logo.png'
 
 function Footer() {
   return (
     <footer className="site-footer">
       <div className="footer-top">
         <Link className="brand footer-brand" to="/">
-          <span className="brand-mark" aria-hidden="true">✳</span><span>StudyNest</span>
+          <img src={logo} alt="" className="brand-logo" />
+            <span>StudyNest</span>
         </Link>
-        <p>A softer place to get things done.</p>
+
+        <p>Your cozy space to study, focus, and grow together.</p>
+
+        <nav className="footer-links" aria-label="Footer navigation">
+          <Link to="/">Home</Link>
+          <Link to="/rooms">Study Rooms</Link>
+          <Link to="/dashboard">Dashboard</Link>
+          <Link to="/login">Login</Link>
+        </nav>
+
         <div className="social-links" aria-label="Social links">
-          <a href="https://www.instagram.com/dwivedi_sahab_/" aria-label="Instagram">ig</a>
-          <a href="https://tiktok.com" aria-label="TikTok">tk</a>
-          <a href="https://discord.com" aria-label="Discord">dc</a>
+          <a href="https://instagram.com" aria-label="Instagram">IG</a>
+          <a href="https://discord.com" aria-label="Discord">DC</a>
         </div>
       </div>
+
       <div className="footer-bottom">
-        <span>© 2025 StudyNest. Made for the in-between hours.</span>
-        <div className="footer-links"><Link to="/rooms">Find a room</Link><Link to="/dashboard">Your space</Link><Link to="/login">Say hello</Link></div>
+        <span>© 2025 StudyNest. Buddy. Focus. Flourish.</span>
       </div>
     </footer>
   )

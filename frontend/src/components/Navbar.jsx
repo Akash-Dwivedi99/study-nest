@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { Link, NavLink } from 'react-router-dom'
+import logo from '../assets/logo.png'
 
 const navigationLinks = [
   { label: 'Home', to: '/' },
@@ -15,8 +16,8 @@ function Navbar() {
     <header className="site-header">
       <nav className="site-nav" aria-label="Main navigation">
         <Link className="brand" to="/" onClick={() => setMenuOpen(false)}>
-          <span className="brand-mark" aria-hidden="true">✳</span>
-          <span>StudyNest</span>
+          <img src={logo} alt="" className="brand-logo" />
+            <span>StudyNest</span>
         </Link>
         <button
           className="menu-toggle"
