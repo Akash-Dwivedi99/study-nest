@@ -9,7 +9,7 @@ function Footer() {
         </Link>
         <p>A softer place to get things done.</p>
         <div className="social-links" aria-label="Social links">
-          <a href="https://instagram.com" aria-label="Instagram">ig</a>
+          <a href="https://www.instagram.com/dwivedi_sahab_/" aria-label="Instagram">ig</a>
           <a href="https://tiktok.com" aria-label="TikTok">tk</a>
           <a href="https://discord.com" aria-label="Discord">dc</a>
         </div>
